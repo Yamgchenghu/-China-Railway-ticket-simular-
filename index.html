@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中国铁路火车票票根生成器</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>中国铁路火车票票根生成器</h1>
+  <span class="ver">HTML 版 · 对齐 3.0.11</span>
+  <span class="sp"></span>
+  <button id="btnLoad" class="ghost">导入 data.txt</button>
+  <button id="btnData" class="ghost">导出 data.txt</button>
+  <button id="btnPng" class="primary">导出 PNG</button>
+</header>
+
+<main>
+  <aside class="side" id="side"></aside>
+  <section class="stage">
+    <div class="frame"><canvas id="ticket"></canvas></div>
+  </section>
+</main>
+
+<footer>
+  <span class="msg" id="msg"></span>
+  <span class="sp"></span>
+  <button id="btnReset" class="ghost">恢复默认</button>
+</footer>
+
+<input type="file" id="fileData" accept=".txt,text/plain" hidden>
+<script type="module" src="app.js"></script>
+</body>
+</html>
